@@ -45,11 +45,11 @@ For the scope of the project “Real-time Chat Application", we will test as we 
 
 As this is a web-based application so one of the main factors for this to work is the internet. The user has to make sure he/she has a proper internet connection. They must also safeguard their password from falling into the wrong hand.
 
-Chapter 2
+## Chapter 2
 
-Overall Description: The "Real-time Chat Application" main purpose is to make a secure connection between people. We are also trying to build up an easy/user-friendly interface for the people who have a little idea about websites and web materials. This project will make life comfortable. We believe this would help a lot to our users. Though we are new at this we are confident about our project.
+****Overall Description****: The "Real-time Chat Application" main purpose is to make a secure connection between people. We are also trying to build up an easy/user-friendly interface for the people who have a little idea about websites and web materials. This project will make life comfortable. We believe this would help a lot to our users. Though we are new at this we are confident about our project.
 
-2.1 User Classes and Characteristics There will be four types of identity that can control the system: • Owner of the Project • Admin Panel • Developers • Communication Manager • User
+### 2.1 User Classes and Characteristics There will be four types of identity that can control the system: • Owner of the Project • Admin Panel • Developers • Communication Manager • User
 
 Owner of the project: The owner has full access to all the stuff included with the project. The owner can able to make any updates in the project via developers if he wants. Also, he has the right to sell the project to others. In a word, He has the power to make any decision regarding the project.
 
@@ -61,17 +61,17 @@ Communication Manager: He is doing what is going on in the system. Like, He moni
 
 User: The user would be able to chat, see who is online. He has the power to delete his own chat if necessary.
 
-2.2 Operating Environment "Real-time Chat Application" is a web-based online chatting system. To make user friendly we support it as it runs any platform. People using the Mac Book or People using Windows (all versions) can run this on their device readily. Linux user is also capable to run their device. There will be no problems running our project with any operating system.
+### 2.2 Operating Environment "Real-time Chat Application" is a web-based online chatting system. To make user friendly we support it as it runs any platform. People using the Mac Book or People using Windows (all versions) can run this on their device readily. Linux user is also capable to run their device. There will be no problems running our project with any operating system.
 
-2.3 Constraints For every project, there are restrictions and risks. We need to consider them and resolved them to ensure the ultimate success of the project. Time scope and cost are the three primary constraints. • Time constraint: The time constraint means the complete timeline of the project, including the deadlines for each step of the project, and the date of the final deliverable roll-out. We need to take some steps for better time management. Such as planning, scheduling, and monitoring. • Scope constraint: The scope of the project determines its specific objectives, development process. Features and functions, in addition to the tasks required for the completion of the project. • Cost constraint: The cost of the project means the entire budget of the project. The budget of the project is not only resource cost. It also included both fixed and variable costs, including supplies, quality control, licenses, labor, and the financial influence of the project’s team members.
+### 2.3 Constraints For every project, there are restrictions and risks. We need to consider them and resolved them to ensure the ultimate success of the project. Time scope and cost are the three primary constraints. • Time constraint: The time constraint means the complete timeline of the project, including the deadlines for each step of the project, and the date of the final deliverable roll-out. We need to take some steps for better time management. Such as planning, scheduling, and monitoring. • Scope constraint: The scope of the project determines its specific objectives, development process. Features and functions, in addition to the tasks required for the completion of the project. • Cost constraint: The cost of the project means the entire budget of the project. The budget of the project is not only resource cost. It also included both fixed and variable costs, including supplies, quality control, licenses, labor, and the financial influence of the project’s team members.
 
-2.4 Assumptions Since the application is web-based, we can assume that the user is familiar with the web browser. The user knows English just for conversation and properly browsing. Users will possess decent internet connectivity. The user has a smartphone, laptop, or desktop.
+### 2.4 Assumptions Since the application is web-based, we can assume that the user is familiar with the web browser. The user knows English just for conversation and properly browsing. Users will possess decent internet connectivity. The user has a smartphone, laptop, or desktop.
 
-Chapter 3
+## Chapter 3
 
 Requirements There are mainly two types of requirements. • Functional Requirement • Non Functional Requirements
 
-3.1 Functional Requirements This section will cover the functional requirements of the chat application. • Login Menu: This functional requirement is for prompting the user with the option to register for the chat application, logging in, or exit the program.
+### 3.1 Functional Requirements This section will cover the functional requirements of the chat application. • Login Menu: This functional requirement is for prompting the user with the option to register for the chat application, logging in, or exit the program.
 
 • Register function: This aspect of the login menu will ask the user for the name, username, and password of the client. The system will check if the username is available or not. It will close if the username is already taken and will go back to the main login menu.
 
@@ -91,7 +91,7 @@ Requirements There are mainly two types of requirements. • Functional Requirem
 
 • Public Host: We will make it in Public Host. Not Private Host.
 
-3.2 Non-Functional Requirements These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. • User Friendly: The chat application needs to be user-friendly when using its user interface. • Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. • Safety: There will be a backup log so that damage or crush data can be recover. • Security: Users' all personal and external information safety is our main goal. Their Information will remain safe Qualities: The qualities of the systems are,
+### 3.2 Non-Functional Requirements These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. • User Friendly: The chat application needs to be user-friendly when using its user interface. • Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. • Safety: There will be a backup log so that damage or crush data can be recover. • Security: Users' all personal and external information safety is our main goal. Their Information will remain safe Qualities: The qualities of the systems are,
 
 **Maintainability: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on. 1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 2.They will be working on future updates and will keep on updating and notifying users about it. 3.They will also maximize efficiency, reliability, and safety. 4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
 
