@@ -2,3 +2,5 @@
 
 This is the Wiki file for our cse327 project on **"Real-Time Chat Application"**
 
+You'll find many more details on the following pages.
+
