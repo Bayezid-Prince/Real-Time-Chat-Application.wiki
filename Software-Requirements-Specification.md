@@ -1,8 +1,8 @@
 **Software Requirements Specification** 
-For, 
-# Real-time Chat Application
+ 
+** Real-time Chat Application**
 
-North South University
+# North South University
 Software Engineering (CSE - 327.10)
 13th, March 2021
 
