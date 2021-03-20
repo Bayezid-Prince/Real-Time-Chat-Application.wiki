@@ -1,15 +1,17 @@
-Software Requirements Specification 
+**Software Requirements Specification** 
 For, 
-Real-time Chat Application
+# Real-time Chat Application
+
+North South University
+Software Engineering (CSE - 327.10)
+13th, March 2021
 
 Prepared by, 
 • Bayezid Bin Zahid (BBZ) 
 • Umme Sumaiya (US) 
 • Md. Adnan Uddin Chy (MAU)
 
-North South University
-Software Engineering (CSE - 327.10)
-13th, March 2021
+
 
 Contents Revision History:
 1 Introduction  
