@@ -11,8 +11,8 @@ Start Time: 1.00 pm
 End Time: 1.27 pm
 
 **Decisions**
-* Team decided to use Javascript Language and PHP for the project.
-* Team decided to use JSON choice for the framework. (Depending on Time).
+* Team decided to use Javascript Language, Mysql, and PHP for the project.
+* Team decided to use JSON as for the framework. (Depending on Time).
 * The next 1 week, the team will work on finding suitable coding standards and Documentation tools.
 * We have distributed our work among team members.
 
