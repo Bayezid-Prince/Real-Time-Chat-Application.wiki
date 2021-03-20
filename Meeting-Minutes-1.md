@@ -21,3 +21,11 @@ End Time: 1.27 pm
 2.  Finding suitable Documentation tools for our code. At least two Documentation tools need to be searched (Two if possible).
 3.  Maintain Slack (Creating New Channel for smooth Conversations about the on-going project work).
 4.  Maintain Github and Github-wiki (Upload file in Proper Time).
+
+
+| Action | Allocated member | Deadline |
+| --- | --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
