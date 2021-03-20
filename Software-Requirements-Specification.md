@@ -1,6 +1,7 @@
 # Real-time Chat Application
 
 **North South University**
+
 Course: CSE327 (Software Engineering)
 
 Section: 10
