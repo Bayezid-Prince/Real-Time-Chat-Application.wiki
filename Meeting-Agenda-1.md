@@ -4,7 +4,7 @@
 
 **Information Updates/Reminders**
 
-* The next 7-8 weeks, we are going to work on a Project “Online Health Care”.
+* The next 7-8 weeks, we are going to work on a Project “Real-Time Chat Application”.
 
 * Everyone should be able to join in and use git, GitHub wiki, Trello, Slack.
 
