@@ -6,7 +6,7 @@
 
 **Meeting Chair:** Md.Adnan Uddin Chy
 
-Start Time: 1.00 pm
+Start Time: 1.03 pm
 
 End Time: 1.27 pm
 
