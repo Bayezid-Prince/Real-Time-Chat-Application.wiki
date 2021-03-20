@@ -1,6 +1,6 @@
 # Meeting Agenda
 
-**Date/Location:** 17-March-2021 at 1:00 pm on Slack.
+**Date/Location:** 17-March-2021 at 1:03 pm on Slack.
 
 **Information Updates/Reminders**
 
