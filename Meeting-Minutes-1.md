@@ -25,7 +25,11 @@ End Time: 1.27 pm
 
 | Action | Allocated member | Deadline |
 | --- | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Action-1 | Md.Adnan Uddin Chy  | 21/03/2021 |
+| Action-2 | Bayezid Bin Zahid, Umme Sumaiya  | 21/03/2021 |
+| Action-3 | Bayezid Bin Zahid, Umme Sumaiya  | N/A |
+| Action-2 | Bayezid Bin Zahid, Umme Sumaiya, Md.Adnan Uddin Chy   | N/A |
+
+
 
 
