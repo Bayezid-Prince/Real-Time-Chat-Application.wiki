@@ -17,7 +17,7 @@ End Time: 1.27 pm
 * We have distributed our work among team members.
 
 **Actions**
-1.  Finding Suitable Coding Standard. At least two Coding Standards need to search.
+1.  Finding Suitable Coding Standard. At least two Coding Standards need to search(Two if possible).
 2.  Finding suitable Documentation tools for our code. At least two Documentation tools need to be searched.
 3.  Maintain Slack (Creating New Channel for smooth Conversations about the on-going project work).
 4.  Maintain Github and Github-wiki (Upload file in Proper Time).
