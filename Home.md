@@ -1,2 +1,4 @@
-**Welcome to our CSE327 Project (Real-Time-Chat-Application) wiki!**
+**Welcome to our CSE327 Project wiki!**
+
+This is the Wiki file for our cse327 project on **"Real-Time Chat Application"**
 
