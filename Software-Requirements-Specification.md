@@ -1,13 +1,17 @@
-**Real-time Chat Application**
+# Real-time Chat Application
 
-# North South University
-Software Engineering (CSE - 327.10)
-13th, March 2021
+**North South University**
+Course: CSE327 (Software Engineering)
+Section: 10
 
 Prepared by, 
-• Bayezid Bin Zahid (BBZ) 
-• Umme Sumaiya (US) 
-• Md. Adnan Uddin Chy (MAU)
+
+**• Bayezid Bin Zahid (BBZ) **
+**• Umme Sumaiya (US) **
+**• Md. Adnan Uddin Chy(1721346042)**
+
+13th, March 2021
+
 
 
 
