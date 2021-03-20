@@ -1,6 +1,6 @@
 # Meeting Minutes 
 
-**Date/Location:** 17-March-2021 at 1:00 pm on Slack.
+**Date/Location:** 17-March-2021 at 1:03 pm on Slack.
 
 **Attendees:** Bayezid Bin Zahid, Umme Sumaiya, Md.Adnan Uddin Chy
 
