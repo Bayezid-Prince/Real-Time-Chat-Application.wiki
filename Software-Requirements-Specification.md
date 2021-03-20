@@ -1,62 +1,49 @@
-# Real-time Chat Application
+# Software Requirements Specification 
 
-**North South University**
-
-Course: CSE327 (Software Engineering)
-
-Section: 10
+****Real-time Chat Application****
 
 Prepared by, 
 
-**• Bayezid Bin Zahid (BBZ) **
+* Bayezid Bin Zahid (BBZ) 
 
-**• Umme Sumaiya (US) **
+*  Umme Sumaiya (US) 
 
-**• Md. Adnan Uddin Chy(1721346042)**
+*  Md. Adnan Uddin Chy (MAU)
+
+
+North-South University
+
+Software Engineering (CSE - 327.10)
 
 13th, March 2021
 
+## Chapter 1
 
+### Introduction 
 
+“Real-time Chat Application” a web-based real-time chat application is for people to establish communication with each other. People of all ages and countries would be able to use it to chat with other people. Our main goal is to create a link between people with technology to communicate better. We are working to design such a system that will reduce a lot of hassles and will be user-friendly too. During this pandemic, it is hard for people to gather and enjoy a peaceful hangout. With the help of this application, people can share thoughts and make conversations from anywhere without coming into contact with any other soul.
 
-Contents Revision History:
-1 Introduction  
-1.1 Purpose 
-1.2 Intended Audience and User 
-1.3 Product Scope  
-1.4 Risk Definition   
-2 Overall Description 
-2.1 User Classes and Characteristics 
-2.2 Operating Environment 
-2.3 Constraints 
-2.4 Assumptions  
-3 Requirements 
-3.1 Functional Requirements  
-3.2 Non Functional Requirements 
+### 1.1 Purpose:
 
-Revision History: 
-• Revision Date-----Author(s)-----Description
+The primary purpose of this "Real-time Chat Application" is to provide users a free, calm, stable platform to make conversation. Anyone can be able use it. Take the example of a patient. They will be able to get treatment anytime without going to the hospitals. Doctors will be able to share their advice and precaution plans with patients using our application. The system offers excellent data protection on all user interaction levels and provides storage and backup facilities that are accurate and reliable. We will build this application using MySQL, PHP, and JavaScript. We will also connect it to the public host. So, people can find it and sign up to use it.
 
-• 6.03.2021-----Sumaiya Aboni----- Introduction, Purpose, Scope, risk
+### 1.2 Intended Audience and User
 
-• 8.03.2021-----Bayezid Bin Zahid----- Overall Description, User classes, needs, environment
+This Software Requirements Specification are for 
+• Developers 
+• End users 
 
-• 10.03.2021-----Adnan Uddin Chy----- Assumption, Constraints, Function, and Non-functional requirements
+Developers: Developers who can review the project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it (design and code the application – it sets the guidelines for future development). They can further update this project for betterment.
 
-• 12.03.2021-----Everyone-----Finale Version2
+End-users: End-users of this application who wish to read about what this project can do. This the user guide for them to use this application properly.
 
+### 1.3 Product Scope 
 
-Chapter 1
+For the scope of the project “Real-time Chat Application", we will test as we build or make progress. We will start with the database. The database will be for the user register. Then we will add a menu, interface. We are near completion, we will do more testing. Upon completion, we will test to make it smoother and less buggy.
 
-Introduction “Real-time Chat Application” a web-based real-time chat application is for people to establish communication with each other. People of all ages and countries would be able to use it to chat with other people. Our main goal is to create a link between people with technology to communicate better. We are working to design such a system that will reduce a lot of hassles and will be user-friendly too. During this pandemic, it is hard for people to gather and enjoy a peaceful hangout. With the help of this application, people can share thoughts and make conversations from anywhere without coming into contact with any other soul.
+### 1.4 Risk Definition
 
-1.1 Purpose The primary purpose of this "Real-time Chat Application" is to provide users a free, calm, stable platform to make conversation. Anyone can be able use it. Take the example of a patient. They will be able to get treatment anytime without going to the hospitals. Doctors will be able to share their advice and precaution plans with patients using our application. The system offers excellent data protection on all user interaction levels and provides storage and backup facilities that are accurate and reliable. We will build this application using MySQL, PHP, and JavaScript. We will also connect it to the public host. So, people can find it and sign up to use it.
-
-1.2 Intended Audience and User This Software Requirements Specification is for: • Developers • End users Developers: Developers who can review the project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it (design and code the application – it sets the guidelines for future development). They can further update this project for betterment. End-users: End-users of this application who wish to read about what this project can do. This the user guide for them to use this application properly.
-
-1.3 Product Scope For the scope of the project “Real-time Chat Application", we will test as we build or make progress. We will start with the database. The database will be for the user register. Then we will add a menu, interface. We are near completion, we will do more testing. Upon completion, we will test to make it smoother and less buggy.
-
-1.4 Risk Definition As this is a web-based application so one of the main factors for this to work is the internet. The user has to make sure he/she has a proper internet connection. They must also safeguard their password from falling into the wrong hand.
+As this is a web-based application so one of the main factors for this to work is the internet. The user has to make sure he/she has a proper internet connection. They must also safeguard their password from falling into the wrong hand.
 
 Chapter 2
 
@@ -104,8 +91,8 @@ Requirements There are mainly two types of requirements. • Functional Requirem
 
 • Public Host: We will make it in Public Host. Not Private Host.
 
-3.2 Non Functional Requirements These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. • User Friendly: The chat application needs to be user-friendly when using its user interface. • Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. • Safety: There will be a backup log so that damage or crush data can be recover. • Security: Users' all personal and external information safety is our main goal. Their Information will remain safe Qualities: The qualities of the systems are,
+3.2 Non-Functional Requirements These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. • User Friendly: The chat application needs to be user-friendly when using its user interface. • Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. • Safety: There will be a backup log so that damage or crush data can be recover. • Security: Users' all personal and external information safety is our main goal. Their Information will remain safe Qualities: The qualities of the systems are,
 
-**Maintainability: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on. 1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 2.They will be working on future updates and will keep on updating and notifying users about it. 3.They will also maximize efficiency, reliability, and safety. 4.The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
+**Maintainability: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on. 1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 2.They will be working on future updates and will keep on updating and notifying users about it. 3.They will also maximize efficiency, reliability, and safety. 4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
 
 **Usability: System will ensure as much user access as possible. And the system will also have access to accounts. **Testing during/after development: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
