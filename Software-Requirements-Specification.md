@@ -1,5 +1,3 @@
-**Software Requirements Specification** 
- 
 ** Real-time Chat Application**
 
 # North South University
