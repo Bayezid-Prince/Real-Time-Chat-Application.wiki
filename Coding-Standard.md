@@ -60,7 +60,7 @@ class ClassName
 
 ### Functions:
 
-A function is a piece of code that does a specific task. Each programming language consists of a lot of functions that do different tasks. There are two them majorly used: lowercase with underscore separators and camelcase.
+A function is a piece of code that does a specific task. Each programming language consists of a lot of functions that do different tasks. There are two majorly used: lowercase with underscore separators and camelcase.
 
 **Example:**
 
@@ -83,4 +83,21 @@ We should always keep in mind that a function should always start with a “Verb
 
 $user = new User();
 $user->delete(2); // Delete the user with ID = 2
+```
+
+### Class Name:
+
+Each class should be declared in its own file. And class names must be in “StudlyCaps”.
+Private and protected properties in a class must be prefixed with a single underscore.
+
+**Example**
+
+```PHPclass Circle{
+  public PI = 3.14;
+  private $_radius; 
+
+  private function _calculateArea(){
+    return self::PI * $_radius * $_radius;
+  }
+}
 ```
