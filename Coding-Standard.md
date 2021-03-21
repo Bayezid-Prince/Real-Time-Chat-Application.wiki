@@ -29,3 +29,12 @@ All constant names are written in UPPERCASE. This includes true, false and null.
 Must have either one of public/protected/private and abstract/final comes after them if used. static is the last modifier. One must not put any spaces before and after braces and must put a newline before curly braces. Also, must not put any whitespaces before commas in arguments, and must put one whitespace after them.
 
 **Example:**
+
+```class ClassName
+{
+    abstract protected function abstractDoSomething();
+    final public static function doSomething($arg1, $arg2, $arg3)
+    {
+        // ...
+    }
+}```
