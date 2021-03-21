@@ -128,3 +128,33 @@ $x = ($a + $b) * $c / $d + foo();
 
 To create a custom exception handler you must create a special class with functions that can be called when an exception occurs in PHP. The class must be an extension of the exception class.
 The custom exception class inherits the properties from PHP's exception class and you can add custom functions to it.
+
+### Block Comments:
+
+phpDoc blocks are descriptive comments that are part of the application code. They are used to describe the PHP element in the exact location in the code where the element appears. The block consists of a short description, long description, and phpDoc tags.
+
+**Example:**
+When creating a phpDoc Block comment for the following function:
+```PHP
+function add ($a, $b) {
+
+    return $a + $b;
+
+}
+```
+the following comment will be created:-
+``PHP
+**
+
+ * Enter description here...
+
+ *
+
+ * @param unknown_type $a
+
+ * @param unknown_type $b
+
+ * @return unknown
+
+ */
+```
