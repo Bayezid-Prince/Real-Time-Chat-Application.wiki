@@ -145,17 +145,12 @@ function add ($a, $b) {
 the following comment will be created:-
 
 ```PHP
-**
-
- * Enter description here...
-
- *
-
- * @param unknown_type $a
-
- * @param unknown_type $b
-
- * @return unknown
+/**
+* Enter description here...
+*
+* @param unknown_type $a
+* @param unknown_type $b
+* @return unknown
 
  */
 ```
