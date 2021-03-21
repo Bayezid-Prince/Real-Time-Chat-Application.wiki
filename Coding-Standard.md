@@ -107,7 +107,7 @@ class Circle{
 
 ### Indentation:
 
-**Line Formatting **
+**Line Formatting:**
 ```PHP
 function foo() {
   $x = 2;
