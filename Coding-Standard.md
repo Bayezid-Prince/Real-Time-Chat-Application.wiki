@@ -92,7 +92,8 @@ Private and protected properties in a class must be prefixed with a single under
 
 **Example**
 
-```PHPclass Circle{
+```PHP
+class Circle{
   public PI = 3.14;
   private $_radius; 
 
