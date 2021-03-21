@@ -134,6 +134,7 @@ The custom exception class inherits the properties from PHP's exception class an
 phpDoc blocks are descriptive comments that are part of the application code. They are used to describe the PHP element in the exact location in the code where the element appears. The block consists of a short description, long description, and phpDoc tags.
 
 **Example:**
+
 When creating a phpDoc Block comment for the following function:
 ```PHP
 function add ($a, $b) {
