@@ -59,3 +59,16 @@ class ClassName
 
 
 ### Functions:
+
+A function is a piece of code that does a specific task. Each programming language consists of a lot of functions that do different tasks. There are two them majorly used: lowercase with underscore separators and camelcase.
+
+**Example:**
+
+```PHPfunction get_name(){
+  // Do something
+}
+
+function getName(){
+  // Do something
+}
+```
