@@ -30,7 +30,8 @@ Must have either one of public/protected/private and abstract/final comes after 
 
 **Example:**
 
-```class ClassName
+```PHP
+class ClassName
 {
     abstract protected function abstractDoSomething();
     final public static function doSomething($arg1, $arg2, $arg3)
@@ -43,7 +44,8 @@ Must have either one of public/protected/private and abstract/final comes after 
 _If there are too many arguments, one can put a newline after ( and write one argument per line. In this case, can’t write multiple variables on one line. Also, should write ) and { on the same line, separated by whitespace._
 
 
-```class ClassName
+```php
+class ClassName
 {
     public function doSomething(
         TypeHint $arg1,
