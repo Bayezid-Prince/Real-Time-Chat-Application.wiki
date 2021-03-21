@@ -8,7 +8,7 @@ Coding standards are collections of coding rules, guidelines, and best practices
 
 Variable names are written in lowerCamelCase and should be not shortened beyond recognition, but rather longer if it makes their meaning clearer.
 
-** Example:**
+**Example:**
 
 * $singletonObjectsRegistry
 * $argumentsArray
@@ -18,7 +18,7 @@ Variable names are written in lowerCamelCase and should be not shortened beyond 
 
 All constant names are written in UPPERCASE. This includes true, false and null. Words can be separated by underscores.
 
-** Example:**
+**Example:**
 
 * STUFF_LEVEL
 * COOLNESS_FACTOR
@@ -27,3 +27,5 @@ All constant names are written in UPPERCASE. This includes true, false and null.
 ### Method Name:
 
 Must have either one of public/protected/private and abstract/final comes after them if used. static is the last modifier. One must not put any spaces before and after braces and must put a newline before curly braces. Also, must not put any whitespaces before commas in arguments, and must put one whitespace after them.
+
+**Example:**
