@@ -10,6 +10,6 @@ Variable names are written in lowerCamelCase and should be not shortened beyond 
 
 ### Example:
 
-$singletonObjectsRegistry
-$argumentsArray
-$aLotOfHtmlCode
+* $singletonObjectsRegistry
+* $argumentsArray
+* $aLotOfHtmlCode
