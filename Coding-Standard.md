@@ -38,3 +38,17 @@ Must have either one of public/protected/private and abstract/final comes after 
         // ...
     }
 }```
+
+If there are too many arguments, one can put a newline after ( and write one argument per line. In this case, can’t write multiple variables on one line. Also, should write ) and { on the same line, separated by whitespace.
+
+```class ClassName
+{
+    public function doSomething(
+        TypeHint $arg1,
+        $arg2,
+        $arg3,
+        $arg4
+    ) {
+        // ...
+    }
+}```
