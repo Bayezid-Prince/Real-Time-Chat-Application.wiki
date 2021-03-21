@@ -143,7 +143,8 @@ function add ($a, $b) {
 }
 ```
 the following comment will be created:-
-``PHP
+
+```PHP
 **
 
  * Enter description here...
