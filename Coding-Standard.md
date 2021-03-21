@@ -106,3 +106,20 @@ class Circle{
 ```
 
 ### Indentation:
+
+**Line Formatting **
+```PHP
+function foo() {
+  $x = 2;
+  print($x);
+}
+
+function bar() {
+  $y = 2
+  print($y);
+}
+```
+**Spacing:**
+```PHP
+$x = ($a + $b) * $c / $d + foo();
+```
