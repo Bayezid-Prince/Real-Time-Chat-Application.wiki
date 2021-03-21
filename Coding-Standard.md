@@ -72,3 +72,15 @@ function getName(){
   // Do something
 }
 ```
+
+We should always keep in mind that a function should always start with a “Verb” which defines what that function is trying to do in conjunction with the name of the “Entity” being affected by this function. “Class Method” – it is simply a function but inside a class, here is how we can handle the naming convention for Class Methods:
+
+```PHPclass User{ 
+  public function delete($id){
+    // Do something
+  }
+}
+
+$user = new User();
+$user->delete(2); // Delete the user with ID = 2
+```
