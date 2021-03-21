@@ -64,7 +64,8 @@ A function is a piece of code that does a specific task. Each programming langua
 
 **Example:**
 
-```PHPfunction get_name(){
+```PHP
+function get_name(){
   // Do something
 }
 
@@ -75,7 +76,8 @@ function getName(){
 
 We should always keep in mind that a function should always start with a “Verb” which defines what that function is trying to do in conjunction with the name of the “Entity” being affected by this function. “Class Method” – it is simply a function but inside a class, here is how we can handle the naming convention for Class Methods:
 
-```PHPclass User{ 
+```PHP
+class User{ 
   public function delete($id){
     // Do something
   }
