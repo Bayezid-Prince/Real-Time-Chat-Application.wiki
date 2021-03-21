@@ -7,3 +7,9 @@ Coding standards are collections of coding rules, guidelines, and best practices
 ### Variable name:
 
 Variable names are written in lowerCamelCase and should be not shortened beyond recognition, but rather longer if it makes their meaning clearer.
+
+### Example:
+
+$singletonObjectsRegistry
+$argumentsArray
+$aLotOfHtmlCode
