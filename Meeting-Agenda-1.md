@@ -15,6 +15,6 @@
 * Decision about work distribution
 
 **General Items**
-* Team will allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
+* Team will allocate one/two team members to check coding standards. He/She/They should come up with at-least 2 coding standards.
 * Need GitHub wiki pages to document project details.
 * Need a workspace in Slack project to track the time the team uses. Someone needs to create and invite team members. We need to decide when to create channels in the workplace and need to do all communications there.
