@@ -40,11 +40,10 @@ class ClassName
     {
         // ...
     }
-}```
+}
 
-
-
-```PHPclass ClassName
+//when too many arguments
+class ClassName
 {
     public function doSomething(
         TypeHint $arg1,
