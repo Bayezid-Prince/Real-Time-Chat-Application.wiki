@@ -41,10 +41,10 @@ class ClassName
 }```
 
 
-_If there are too many arguments, one can put a newline after ( and write one argument per line. In this case, can’t write multiple variables on one line. Also, should write ) and { on the same line, separated by whitespace._
+If there are too many arguments, one can put a newline after ( and write one argument per line. In this case, can’t write multiple variables on one line. Also, should write ) and { on the same line, separated by whitespace.
 
 
-```php
+```PHP
 class ClassName
 {
     public function doSomething(
@@ -53,6 +53,6 @@ class ClassName
         $arg3,
         $arg4
     ) {
-        // ...
+        // ..
     }
 }```
