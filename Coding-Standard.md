@@ -28,6 +28,8 @@ All constant names are written in UPPERCASE. This includes true, false and null.
 
 Must have either one of public/protected/private and abstract/final comes after them if used. static is the last modifier. One must not put any spaces before and after braces and must put a newline before curly braces. Also, must not put any whitespaces before commas in arguments, and must put one whitespace after them.
 
+If there are too many arguments, one can put a newline after ( and write one argument per line.
+
 **Example:**
 
 ```PHP
@@ -38,10 +40,9 @@ class ClassName
     {
         // ...
     }
-}```PHP
+}```
 
 
-If there are too many arguments, one can put a newline after ( and write one argument per line. In this case, can’t write multiple variables on one line. Also, should write ) and { on the same line, separated by whitespace.
 
 
 ```PHP
