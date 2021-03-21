@@ -44,9 +44,7 @@ class ClassName
 
 
 
-
-```PHP
-class ClassName
+```PHPclass ClassName
 {
     public function doSomething(
         TypeHint $arg1,
