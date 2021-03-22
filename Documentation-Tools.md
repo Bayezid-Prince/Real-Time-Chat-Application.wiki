@@ -17,4 +17,4 @@ A sphinx is a tool that makes it easy to create intelligent and beautiful docume
 
 For our documentation, we will follow this video for installing Sphinx on windows 10 and for documentation
 
-**Video link:** [Link Text]https://www.youtube.com/watch?v=BFGLxpJDns0&ab_channel=OpenSourceOptions
+**Video link:** [Link Text](https://www.youtube.com/watch?v=BFGLxpJDns0&ab_channel=OpenSourceOptions)
