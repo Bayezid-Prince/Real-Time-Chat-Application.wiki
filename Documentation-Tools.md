@@ -1,2 +1,2 @@
-# Documentation Tools
+## Documentation Tool: Sphinx
 
