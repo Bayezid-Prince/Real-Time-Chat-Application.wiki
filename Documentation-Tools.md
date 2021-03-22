@@ -9,6 +9,7 @@ A sphinx is a tool that makes it easy to create intelligent and beautiful docume
 
 ### Using Sphinx for Python Documentation:
 
+
 * Step 1: Use sphinx- quickstart to generate Sphinx source directory with conf.py and index.rst.
 * Step 2: Configure the conf.py....
 * Step 3: Use sphinx- apidoc to generate reStructured Text files from source code.
