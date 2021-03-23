@@ -4,11 +4,11 @@
 
 Prepared by, 
 
-* Bayezid Bin Zahid (BBZ) 
+* Bayezid Bin Zahid (1611942) 
 
 *  Umme Sumaiya (US) 
 
-*  Md. Adnan Uddin Chy (MAU)
+*  Md. Adnan Uddin Chy (1721346)
 
 
 North-South University
