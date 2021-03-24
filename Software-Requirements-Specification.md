@@ -51,7 +51,17 @@ As this is a web-based application so one of the main factors for this to work i
 
 ### 2.1 User Classes and Characteristics:
 
-There will be four types of identity that can control the system: • Owner of the Project • Admin Panel • Developers • Communication Manager • User
+There will be four types of identity that can control the system: 
+
+• Owner of the Project 
+
+• Admin Panel 
+
+• Developers 
+
+• Communication Manager 
+
+• User
 
 ****Owner of the project****: The owner has full access to all the stuff included with the project. The owner can able to make any updates in the project via developers if he wants. Also, he has the right to sell the project to others. In a word, He has the power to make any decision regarding the project.
 
