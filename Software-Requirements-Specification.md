@@ -6,9 +6,9 @@ Prepared by,
 
 * Bayezid Bin Zahid (1611942) 
 
-*  Umme Sumaiya (US) 
+*  Umme Sumaiya (1713042) 
 
-*  Md. Adnan Uddin Chy (1721346)
+*  Md. Adnan Uddin Chy (1713042)
 
 
 North-South University
@@ -107,4 +107,4 @@ These are the nonfunctional requirements of the chat application. This is basica
 
 ****Maintainability****: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on. 1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 2.They will be working on future updates and will keep on updating and notifying users about it. 3.They will also maximize efficiency, reliability, and safety. 4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
 
-****Usability****: System will ensure as much user access as possible. And the system will also have access to accounts. **Testing during/after development: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
+****Usability****: The system will ensure as much user access as possible. And the system will also have access to accounts. **Testing during/after development: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
