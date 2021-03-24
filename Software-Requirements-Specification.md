@@ -105,9 +105,7 @@ This section will cover the functional requirements of the chat application. •
 
 • Different Browsers: The user can open the application with different browsers. Even opening in different browsers, users won’t get logged out.
 
-• Login function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online.
-
-• Logout: This aspect will give the option to logout of the chat application and will go back to the login menu.
+• Login / Logout function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online. This aspect will also give the option to logout of the chat application and will go back to the login menu.
 
 • Public Host: We will make it in Public Host. Not Private Host.
 
