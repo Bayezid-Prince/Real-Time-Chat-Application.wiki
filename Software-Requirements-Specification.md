@@ -53,7 +53,7 @@ As this is a web-based application so one of the main factors for this to work i
 
 ### 2.1 User Classes and Characteristics:
 
-There will be four types of identity that can control the system: 
+There will be five types of identity that can control the system: 
 
 • Owner of the Project 
 
