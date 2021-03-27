@@ -119,8 +119,28 @@ This section will cover the functional requirements of the chat application.
 
 ### 3.2 Non-Functional Requirements:
 
-These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. • User Friendly: The chat application needs to be user-friendly when using its user interface. • Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. • Safety: There will be a backup log so that damage or crush data can be recover. • Security: Users' all personal and external information safety is our main goal. Their Information will remain safe Qualities: The qualities of the systems are,
+These are the nonfunctional requirements of the chat application. This is basically the section that deals with the quality of the chat application rather than the functionalities of the application. 
 
-****Maintainability****: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on. 1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 2.They will be working on future updates and will keep on updating and notifying users about it. 3.They will also maximize efficiency, reliability, and safety. 4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
+• User Friendly: The chat application needs to be user-friendly when using its user interface. 
 
-****Usability****: The system will ensure as much user access as possible. And the system will also have access to accounts. **Testing during/after development: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
+• Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. 
+
+• Safety: There will be a backup log so that damage or crush data can be recover. 
+
+• Security: Users' all personal and external information safety is our main goal. Their Information will remain safe 
+
+**Qualities**: The qualities of the systems are,
+
+**Maintainability**: An integral part of this software is the maintenance one, which requires an accurate maintenance plan to be prepared during the software development. It should specify how users will request modifications or report problems. There will be certain key factors where our admin team will work on.
+
+1.Our Team will monitor 24/7 if any user faces any uncertain problem. And if they find any, then they will certainly solve that. 
+
+2.They will be working on future updates and will keep on updating and notifying users about it. 
+
+3.They will also maximize efficiency, reliability, and safety. 
+
+4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
+
+**Usability**: The system will ensure as much user access as possible. And the system will also have access to accounts. 
+
+**Testing during/after development**: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
