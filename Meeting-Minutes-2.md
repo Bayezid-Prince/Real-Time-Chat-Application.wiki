@@ -4,6 +4,8 @@
 
 **Attendees**: Bayezid Bin Zahid, Umme Sumaiya, Md.Adnan Uddin Chy
 
+**Meeting Chair**: Bayezid Bin Zahid
+
 **Start Time**: 7.00pm
 
 **End Time**: 7.45pm
