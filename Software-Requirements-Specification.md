@@ -30,7 +30,9 @@ The primary purpose of this "Real-time Chat Application" is to provide users a f
 ### 1.2 Intended Audience and User
 
 This Software Requirements Specification are for 
+
 • Developers 
+
 • End users 
 
 Developers: Developers who can review the project’s capabilities and more easily understand where their efforts should be targeted to improve or add more features to it (design and code the application – it sets the guidelines for future development). They can further update this project for betterment.
