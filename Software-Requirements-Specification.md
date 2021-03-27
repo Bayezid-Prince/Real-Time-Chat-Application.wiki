@@ -137,8 +137,8 @@ These are the nonfunctional requirements of the chat application. This is basica
 
 2.They will be working on future updates and will keep on updating and notifying users about it. 
 
-3.They will also maximize efficiency, reliability, and safety. 
-
+3.They will also maximize efficiency, reliability, and safety.
+ 
 4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
 
 **Usability**: The system will ensure as much user access as possible. And the system will also have access to accounts. 
