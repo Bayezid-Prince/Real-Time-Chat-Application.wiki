@@ -97,7 +97,9 @@ Requirements There are mainly two types of requirements.
 
 ### 3.1 Functional Requirements
  
-This section will cover the functional requirements of the chat application. • Login Menu: This functional requirement is for prompting the user with the option to register for the chat application, logging in, or exit the program.
+This section will cover the functional requirements of the chat application. 
+
+• Login Menu: This functional requirement is for prompting the user with the option to register for the chat application, logging in, or exit the program.
 
 • Register function: This aspect of the login menu will ask the user for the name, username, and password of the client. The system will check if the username is available or not. It will close if the username is already taken and will go back to the main login menu.
 
