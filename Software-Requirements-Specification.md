@@ -89,7 +89,11 @@ Since the application is web-based, we can assume that the user is familiar with
 
 ## Chapter 3
 
-Requirements There are mainly two types of requirements. • Functional Requirement • Non Functional Requirements
+Requirements There are mainly two types of requirements. 
+
+• Functional Requirement 
+
+• Non Functional Requirements
 
 ### 3.1 Functional Requirements
  
