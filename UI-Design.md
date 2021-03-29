@@ -1,16 +1,19 @@
 # Registration:
-
 ![](https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img1.jpg)
 
 
 
 # LogIn:
-![img20210329_171150](https://drive.google.com/drive/u/2/folders/15d1Wei7fl2rY7xKdhMQ435poWFq5njoC)
+![](https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img2.jpg)
 
 
 # After Login:
-![20210329_171225.jpg](https://drive.google.com/drive/u/2/my-drive)
+https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img3.jpg
 
 
 # Menu Page:
-![img](https://drive.google.com/drive/u/2/my-drive)
+https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img4.jpg
+
+
+# Chat Page:
+https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img5.jpg
