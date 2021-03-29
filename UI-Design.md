@@ -1,6 +1,6 @@
 # Registration:
 
-![img1](https://drive.google.com/drive/u/2/folders/15d1Wei7fl2rY7xKdhMQ435poWFq5njoC)
+![](https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img1.jpg)
 
 
 
