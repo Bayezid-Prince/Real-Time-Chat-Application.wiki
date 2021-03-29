@@ -8,7 +8,7 @@
 
 
 # After Login:
-https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img3.jpg
+![](https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img3.jpg)
 
 # Menu Page:
 https://github.com/Bayezid-Prince/Real-Time-Chat-Application/blob/main/wiki_images/img4.jpg
