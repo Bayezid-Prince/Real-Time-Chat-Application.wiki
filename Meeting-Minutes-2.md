@@ -18,7 +18,7 @@
 * We will draw ER diagrams, Database Scheme, and class diagrams.
 
 ## Actions:
-* Action-1: Draw UML & Use case diagram.
+* Action-1: Draw Use case diagram.
 * Action-2: Draw UI design.
 * Action-3: Draw ER diagram.
 * Action-4: Draw Database Scheme.
