@@ -20,12 +20,11 @@
 ## Actions:
 * Action-1: Draw Use case diagram.
 * Action-2: Draw UI design.
-* Action-3: Draw ER diagram.
-* Action-4: Draw Database Scheme.
+* Action-3: Draw Database Scheme.
 
 | Action | Allocated member | Deadline |
 | --- | --- | --- |
 | Action-1 | Bayezid Bin Zahid, Umme Sumaiya   | 29/03/2021 |
 | Action-2 | Md.Adnan Uddin Chy  | 29/03/2021 |
 | Action-3 | Bayezid Bin Zahid  | 29/03/2021 |
-| Action-4 | Umme Sumaiya  | 29/03/2021 |
+| Action-3 | Umme Sumaiya  | 29/03/2021 |
