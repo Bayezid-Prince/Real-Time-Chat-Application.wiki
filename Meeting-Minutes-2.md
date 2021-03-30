@@ -26,5 +26,4 @@
 | --- | --- | --- |
 | Action-1 | Bayezid Bin Zahid, Umme Sumaiya   | 29/03/2021 |
 | Action-2 | Md.Adnan Uddin Chy  | 29/03/2021 |
-| Action-3 | Bayezid Bin Zahid  | 29/03/2021 |
-| Action-3 | Umme Sumaiya  | 29/03/2021 |
+| Action-3 | Bayezid Bin Zahid, Umme Sumaiya  | 29/03/2021 |
