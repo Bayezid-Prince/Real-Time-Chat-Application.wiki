@@ -25,7 +25,7 @@ Software Engineering (CSE - 327.10)
 
 ### 1.1 Purpose:
 
-The primary purpose of this "Real-time Chat Application" is to provide users a free, calm, stable platform to make conversation. Anyone can be able use it. Take the example of a patient. They will be able to get treatment anytime without going to the hospitals. Doctors will be able to share their advice and precaution plans with patients using our application. The system offers excellent data protection on all user interaction levels and provides storage and backup facilities that are accurate and reliable. We will build this application using MySQL, PHP, and JavaScript. We will also connect it to the public host. So, people can find it and sign up to use it.
+The primary purpose of this "Real-time Chat Application" is to provide users a free, calm, stable platform to make conversation. Anyone can be able to use it. Take the example of a patient. They will be able to get treatment anytime without going to the hospitals. Doctors will be able to share their advice and precaution plans with patients using our application. The system offers excellent data protection on all user interaction levels and provides storage and backup facilities that are accurate and reliable. We will build this application using MySQL, PHP, and JavaScript. We will also connect it to the public host. So, people can find it and sign up to use it.
 
 ### 1.2 Intended Audience and User
 
@@ -51,7 +51,50 @@ As this is a web-based application so one of the main factors for this to work i
 
 ****Overall Description****: The "Real-time Chat Application" main purpose is to make a secure connection between people. We are also trying to build up an easy/user-friendly interface for the people who have a little idea about websites and web materials. This project will make life comfortable. We believe this would help a lot to our users. Though we are new at this we are confident about our project.
 
-### 2.1 User Classes and Characteristics:
+2.1 User Stories
+2.1.1 As an outside/inside user
+User Story- Anyone who wants to visit the blood bank management web page or get information
+
+As a User: I want to see the information and also might want to login into the admin panel. But if I only want to see the doctor's name or about the blood bank or their contact no. or how they can help people I can see that in this home page.
+
+Confirmation/Acceptance criteria:
+
+• This homepage is for all user, all can see this page and get an idea about this website
+• User can see about the work or information about this website
+• They can go to the login page through this page
+2.1.2 As a donor User:
+User story- if anyone wants to register as a donor and want to see the blood stoke list
+
+As a donor User: First, I have to go to the login page to log in to the system then select the donor registration page for registering my information. Then after doing blood donation the registration will be successful and I will be able to see my information in the Donor list and my blood group will be safe in stoke blood.
+
+Confirmation/Acceptance criteria:
+
+• Donor can put their information in the registration field
+• If registration is not successful then they have to do registration again
+• Donor can see all the donor list and blood groups in the stoke blood list
+2.1.3 As a blood receiver/collector:
+User Story- I need blood so I want to get the information about the blood group or blood type.
+
+As blood receiver: First I have to go to the login page to log in to the system then go to the stoke blood list for collecting information about the required blood type and group. After finding the required blood group from stoke blood list, I have to complete my registration process as a collector and then I will able to collect my required blood if it is available in the stoke blood list.
+
+Confirmation/Acceptance criteria:
+
+• Collector can find their required blood group
+• They also can see all the donors and the required blood group in the stoke blood list
+• Collector can put their information in the registration field
+• Collector also can check the out-stock blood list for checking if their required blood group is in stoke or not
+2.1.4 As a blood exchanger:
+User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available in the stoke blood list
+
+As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after i am done I can log out of the system and go back to the login page.
+
+Confirmation/Acceptance criteria:
+
+• Exchanger can exchange blood group with another blood bank
+• They also can see the blood group of donors in the exchange blood list
+• Exchanger can put their information in the exchange blood registration field
+
+### 2.2 User Classes and Characteristics:
 
 There will be five types of identity that can control the system: 
 
@@ -75,15 +118,15 @@ There will be five types of identity that can control the system:
 
 ****User****: The user would be able to chat, see who is online. He has the power to delete his own chat if necessary.
 
-### 2.2 Operating Environment:
+### 2.3 Operating Environment:
 
 "Real-time Chat Application" is a web-based online chatting system. To make user friendly we support it as it runs any platform. People using the Mac Book or People using Windows (all versions) can run this on their device readily. Linux user is also capable to run their device. There will be no problems running our project with any operating system.
 
-### 2.3 Constraints: 
+### 2.4 Constraints: 
 
 For every project, there are restrictions and risks. We need to consider them and resolved them to ensure the ultimate success of the project. Time scope and cost are the three primary constraints. • Time constraint: The time constraint means the complete timeline of the project, including the deadlines for each step of the project, and the date of the final deliverable roll-out. We need to take some steps for better time management. Such as planning, scheduling, and monitoring. • Scope constraint: The scope of the project determines its specific objectives, development process. Features and functions, in addition to the tasks required for the completion of the project. • Cost constraint: The cost of the project means the entire budget of the project. The budget of the project is not only resource cost. It also included both fixed and variable costs, including supplies, quality control, licenses, labor, and the financial influence of the project’s team members.
 
-### 2.4 Assumptions: 
+### 2.5 Assumptions: 
 
 Since the application is web-based, we can assume that the user is familiar with the web browser. The user knows English just for conversation and properly browsing. Users will possess decent internet connectivity. The user has a smartphone, laptop, or desktop.
 
