@@ -55,9 +55,9 @@ As this is a web-based application so one of the main factors for this to work i
 
 ## 2.1.1 As an outside/inside user 
 
-User Story- Anyone who wants to visit the blood bank management web page or get information
+User Story- Anyone can see and use the application
 
-As a User: I want to see the information and also might want to login into the admin panel. But if I only want to see the doctor's name or about the blood bank or their contact no. or how they can help people I can see that on this home page.
+As a User: I want to see the information and also might want to login into the admin panel. 
 
 Confirmation/Acceptance criteria:
 
@@ -67,38 +67,7 @@ Confirmation/Acceptance criteria:
 
 • They can go to the login page through this page
 
-2.1.2 As a donor User:
 
-User story- if anyone wants to register as a donor and want to see the blood stoke list
-
-As a donor User: First, I have to go to the login page to log in to the system then select the donor registration page for registering my information. Then after doing blood donation the registration will be successful and I will be able to see my information in the Donor list and my blood group will be safe in stoke blood.
-
-Confirmation/Acceptance criteria:
-
-• Donor can put their information in the registration field
-• If registration is not successful then they have to do registration again
-• Donor can see all the donor list and blood groups in the stoke blood list
-2.1.3 As a blood receiver/collector:
-User Story- I need blood so I want to get the information about the blood group or blood type.
-
-As blood receiver: First I have to go to the login page to log in to the system then go to the stoke blood list for collecting information about the required blood type and group. After finding the required blood group from the stoke blood list, I have to complete my registration process as a collector and then I will able to collect my required blood if it is available in the stoke blood list.
-
-Confirmation/Acceptance criteria:
-
-• Collector can find their required blood group
-• They also can see all the donors and the required blood group in the stoke blood list
-• Collector can put their information in the registration field
-• Collector also can check the out-stock blood list for checking if their required blood group is in stoke or not
-2.1.4 As a blood exchanger:
-User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available on the stoke blood list
-
-As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after I am done I can log out of the system and go back to the login page.
-
-Confirmation/Acceptance criteria:
-
-• Exchanger can exchange blood group with another blood bank
-• They also can see the blood group of donors in the exchange blood list
-• Exchanger can put their information in the exchange blood registration field
 
 ### 2.2 User Classes and Characteristics:
 
