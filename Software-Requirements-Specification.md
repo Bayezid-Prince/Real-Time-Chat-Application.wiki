@@ -51,9 +51,10 @@ As this is a web-based application so one of the main factors for this to work i
 
 ****Overall Description****: The "Real-time Chat Application" main purpose is to make a secure connection between people. We are also trying to build up an easy/user-friendly interface for the people who have a little idea about websites and web materials. This project will make life comfortable. We believe this would help a lot to our users. Though we are new at this we are confident about our project.
 
-2.1 ## User Stories
+## 2.1 User Stories 
 
-2.1.1 ## As an outside/inside user 
+## 2.1.1 As an outside/inside user 
+
 User Story- Anyone who wants to visit the blood bank management web page or get information
 
 As a User: I want to see the information and also might want to login into the admin panel. But if I only want to see the doctor's name or about the blood bank or their contact no. or how they can help people I can see that on this home page.
@@ -61,9 +62,13 @@ As a User: I want to see the information and also might want to login into the a
 Confirmation/Acceptance criteria:
 
 • This homepage is for all user, all can see this page and get an idea about this website
+
 • User can see about the work or information about this website
+
 • They can go to the login page through this page
+
 2.1.2 As a donor User:
+
 User story- if anyone wants to register as a donor and want to see the blood stoke list
 
 As a donor User: First, I have to go to the login page to log in to the system then select the donor registration page for registering my information. Then after doing blood donation the registration will be successful and I will be able to see my information in the Donor list and my blood group will be safe in stoke blood.
