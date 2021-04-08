@@ -51,11 +51,12 @@ As this is a web-based application so one of the main factors for this to work i
 
 ****Overall Description****: The "Real-time Chat Application" main purpose is to make a secure connection between people. We are also trying to build up an easy/user-friendly interface for the people who have a little idea about websites and web materials. This project will make life comfortable. We believe this would help a lot to our users. Though we are new at this we are confident about our project.
 
-2.1 User Stories
-2.1.1 As an outside/inside user
+2.1 ## User Stories
+
+2.1.1 ## As an outside/inside user 
 User Story- Anyone who wants to visit the blood bank management web page or get information
 
-As a User: I want to see the information and also might want to login into the admin panel. But if I only want to see the doctor's name or about the blood bank or their contact no. or how they can help people I can see that in this home page.
+As a User: I want to see the information and also might want to login into the admin panel. But if I only want to see the doctor's name or about the blood bank or their contact no. or how they can help people I can see that on this home page.
 
 Confirmation/Acceptance criteria:
 
@@ -75,7 +76,7 @@ Confirmation/Acceptance criteria:
 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
 
-As blood receiver: First I have to go to the login page to log in to the system then go to the stoke blood list for collecting information about the required blood type and group. After finding the required blood group from stoke blood list, I have to complete my registration process as a collector and then I will able to collect my required blood if it is available in the stoke blood list.
+As blood receiver: First I have to go to the login page to log in to the system then go to the stoke blood list for collecting information about the required blood type and group. After finding the required blood group from the stoke blood list, I have to complete my registration process as a collector and then I will able to collect my required blood if it is available in the stoke blood list.
 
 Confirmation/Acceptance criteria:
 
@@ -84,9 +85,9 @@ Confirmation/Acceptance criteria:
 • Collector can put their information in the registration field
 • Collector also can check the out-stock blood list for checking if their required blood group is in stoke or not
 2.1.4 As a blood exchanger:
-User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available in the stoke blood list
+User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available on the stoke blood list
 
-As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after i am done I can log out of the system and go back to the login page.
+As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after I am done I can log out of the system and go back to the login page.
 
 Confirmation/Acceptance criteria:
 
@@ -112,7 +113,7 @@ There will be five types of identity that can control the system:
 
 ****Admin Panel****: There can be one or multiple admins in the project. It depends on the owner. The admin has access to the central system and has the power to manage the project’s activity. If the admin wishes, then he can do make changes in the central database of the system. He can make the update of the project if the owner wants it. He has the power to monitor all the issues regarding the project and make changes if necessary.
 
-****Developers****: Developers are basically working to develop the project like he has the power to change the theme of the project and make changes in the design in a particular part of the whole system. Include new features in it and so on. However, developers have limitations like they cannot get full access to the system like admin or owner. The only things he can develop the system as the owner and admin wants.
+****Developers****: Developers are basically working to develop the project like he has the power to change the theme of the project and make changes in the design in a particular part of the whole system. Include new features in it and so on. However, developers have limitations like they cannot get full access to the system like admin or owner. The only things he can develop the system as the owner and admin want.
 
 ****Communication Manager****: He is doing what is going on in the system. Like, He monitors the activity, the views of the project, how it works, and how the communication is going on with the users. In a word. He is just monitoring the things of the project and inform the monitoring update to the owner/ admin.
 
@@ -156,7 +157,7 @@ This section will cover the functional requirements of the chat application.
 
 • Different Browsers: The user can open the application with different browsers. Even opening in different browsers, users won’t get logged out.
 
-• Login / Logout function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online. This aspect will also give the option to logout of the chat application and will go back to the login menu.
+• Login / Logout function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online. This aspect will also give the option to log out of the chat application and will go back to the login menu.
 
 • Public Host: We will make it in Public Host. Not Private Host.
 
