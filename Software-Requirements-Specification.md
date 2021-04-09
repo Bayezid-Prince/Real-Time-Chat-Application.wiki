@@ -53,9 +53,9 @@ As this is a web-based application so one of the main factors for this to work i
 
 ## 2.1 User Stories 
 
-## 2.1.1 As an outside/inside user 
+## 2.1.1 As an outside / new User 
 
-User Story- Anyone can see and use the application
+User Story - Anyone can see and use the application
 
 As a User: I want to see the information and also might want to login into the admin panel. 
 
@@ -66,6 +66,18 @@ Confirmation/Acceptance criteria:
 • User can see about the work or information about this website
 
 • They can go to the login page through this page
+
+## 2.1.2 As a Registered User:
+
+As a Registered User: First, I have to go to the login page. But since I'm not in the system, I have to select the registration page for registering my information. Then after doing this, I will be able to log in and use this application.
+
+Confirmation/Acceptance criteria:
+
+• New Users can put their information in the registration field
+
+• If registration is not successful then they have to do registration again
+
+• Once done, they can use this application
 
 
 
