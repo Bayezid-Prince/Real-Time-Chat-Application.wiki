@@ -109,15 +109,17 @@ Confirmation/Acceptance criteria:
 
 ## 2.1.5 As the Owner:
 
-User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available in the stoke blood list
+User Story- He / She has full control over the project/application.
 
-As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after i am done I can log out of the system and go back to the login page.
+As the Owner: He / She can access the central system directly without login. They can see all activities and make changes in the system and in the project. They can also sell or update the project. Assign admin as needed and communication managers. 
 
 Confirmation/Acceptance criteria:
 
-• Exchanger can exchange blood group with another blood bank
-• They also can see the blood group of donors in the exchange blood list
-• Exchanger can put their information in the exchange blood registration field
+• Full control over the system.
+
+• Power to make changes, sell, or update the project.
+
+• Assign admin, developers if needed. 
 
 ### 2.2 User Classes and Characteristics:
 
