@@ -61,11 +61,11 @@ As a User: I want to see the information and also might want to login into the a
 
 Confirmation/Acceptance criteria:
 
-• This homepage is for all user, all can see this page and get an idea about this website
+• This homepage is for all users, all can see this page and get an idea about this website.
 
-• User can see about the work or information about this website
+• User can see about the work or information about this website.
 
-• They can go to the login page through this page
+• They can go to the login page through this page.
 
 ## 2.1.2 As a Registered User:
 
@@ -73,13 +73,51 @@ As a Registered User: First, I have to go to the login page. But since I'm not i
 
 Confirmation/Acceptance criteria:
 
-• New Users can put their information in the registration field
+• New Users can put their information in the registration field.
 
-• If registration is not successful then they have to do registration again
+• If registration is not successful then they have to do registration again.
 
-• Once done, they can use this application
+• Once done, they can use this application.
 
+## 2.1.3 As a Communication Manager:
 
+User Story- I need to have a clear concept of the application and be able to handle any issues.
+
+As Communication Manager: First I have to go to the login page to log in to the system. I will be given clearance from the owner of the project to monitor activities. 
+
+Confirmation/Acceptance criteria:
+
+• Have limited access to the project.
+
+• They also can monitor the activities of the users. 
+
+• Handle and monitor communication issues.
+
+## 2.1.4 As an Admin:
+
+User Story- I want to be able to access the central system and make necessary changes in the project.
+
+As an Admin: First I have to go to the login page to log in to the system. I will be able to make changes in the database and update the project if needed directly from the project if the owner wants me to.
+
+Confirmation/Acceptance criteria:
+
+• Can be appointed by the owner.
+ 
+• Monitor all activities in the project.
+ 
+• Change or update the database if necessary.
+
+## 2.1.5 As the Owner:
+
+User Story- I want to exchange the blood group with another blood bank if my required blood group or blood type isn’t available in the stoke blood list
+
+As a blood exchanger: First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the blood group with another blood bank. After finding the required exchanger I have to complete the exchange blood registration process and then I will able to exchange the blood group with another bank. Then after i am done I can log out of the system and go back to the login page.
+
+Confirmation/Acceptance criteria:
+
+• Exchanger can exchange blood group with another blood bank
+• They also can see the blood group of donors in the exchange blood list
+• Exchanger can put their information in the exchange blood registration field
 
 ### 2.2 User Classes and Characteristics:
 
