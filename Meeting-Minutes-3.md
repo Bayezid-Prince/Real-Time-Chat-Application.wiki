@@ -4,9 +4,9 @@
 
 **Attendees**: Bayezid Bin Zahid, Umme Sumaiya, Md.Adnan Uddin Chy
 
-**Start Time**: 1.26pm
+**Start Time**: 1.26 pm
 
-**End Time**: 1.35pm
+**End Time**: 1.50 pm
 
 
 ## Decisions:
