@@ -8,12 +8,17 @@ PHPUnit is a framework that creates a test suite for testing functions and class
 
 Normally, you would write a class, do some unsystematic tests using echo() or var_dump(). After this, you use the class in your application and hope everything is ok. To benefit from PHPUnit you should rethink the flow. The best way is to do this:
 
-1. Create class
+1. Create a class.
 
-2. Create a test suite
+2. Create a test suite.
 
-3. Implement the class
+3. Implement the class.
 
-4. Run test suite
+4. Run the test suite.
 
-5. Fix any error or failures and run the test again
+5. Fix any error or failures and run the test again.
+
+It is an easy and effective way. Creating the test suite using PHPUnit needs only a few minutes and running the test suite only seconds.
+
+# Design a class:
+
