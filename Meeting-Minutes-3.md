@@ -17,5 +17,5 @@
 ## Actions:
 
 * Complete Coding for each function allocated for each member.
-* Complete unittesting for any of the allocated function.
+* Complete unit testing for any of the allocated functions.
  
