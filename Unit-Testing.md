@@ -26,6 +26,7 @@ Let's start with a small example: a string class. First, we create a bunch of fu
 
 —- string.php —-
 
+```
 <?php
 class String
 {
@@ -49,3 +50,4 @@ class String
   }
   }
   ?>
+```
