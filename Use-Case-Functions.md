@@ -58,4 +58,38 @@
 
 2. Unsuccessful: The actor will be redirected to the landing page with a message "email or password invalid."
 
-### Exception: redirect to a server error page with error code.
+### Exception: 
+
+1. redirect to a server error page with an error code.
+
+# Title: Feedback
+
+## Actor: User
+
+### Scenario:
+
+1. Users will be able to see their profile page history.
+
+2. User can check their prescriptions from a list where prescriptions will appear by the date they were assigned to them.
+
+### Exception:
+
+1. Sometimes, a doctor can give the wrong feed
+
+### Precondition:
+
+1. The user must have a device with an internet connection
+
+2. The user must make appointments.
+
+3. The user must need to follow the prescription.
+
+### Postcondition:
+
+1. Successful: The user faced no problem communicating with the doctor, followed the reports, and gives nice feedback to the doctor.
+
+2. Unsuccessful: Due to the online e care system, Doctor didn’t give the user a proper solution.
+
+### Exception: 
+
+1. Redirect the main page.
