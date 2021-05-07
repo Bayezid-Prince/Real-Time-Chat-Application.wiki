@@ -16,5 +16,5 @@
 
 ## Actions:
 
-* Get ideas on how to properly write test codes for the unit testing. 
+* Get ideas on how to write test codes for the unit testing properly. 
  
