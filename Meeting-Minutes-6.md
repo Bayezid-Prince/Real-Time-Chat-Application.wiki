@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date/Location**: 07-May-2021 at 09:00 pm on Google Meet.
+**Date/Location**: 07-May-2021 at 09:00 pm on Slack.
 
 **Attendees**: Bayezid Bin Zahid, Md.Adnan Uddin Chy, Umme Sumaiya. 
 
@@ -18,5 +18,5 @@
 
 * Create a Use Case Function 
 
-* Proper instructions to create a branch and pull request in github  
+* Proper instructions to create a branch and pull request in Github  
  
