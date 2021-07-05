@@ -21,7 +21,7 @@ Software Engineering (CSE - 327.10)
 
 ### Introduction 
 
-“Real-time Chat Application” a web-based real-time chat application is for people to establish communication with each other. People of all ages and countries would be able to use it to chat with other people. Our main goal is to create a link between people with technology to communicate better. We are working to design such a system that will reduce a lot of hassles and will be user-friendly too. During this pandemic, it is hard for people to gather and enjoy a peaceful hangout. With the help of this application, people can share thoughts and make conversations from anywhere without coming into contact with any other soul.
+“Real-time Chat Application,” a web-based real-time chat application, allows people to establish communication with each other. People of all ages and countries would be able to use it to chat with other people. Our main goal is to create a link between people with technology to communicate better. We are working to design such a system that will reduce many hassles and be user-friendlyo. During this pandemic, it is hard for people to gather and enjoy a peaceful hangout. With the help of this application, people can share thoughts and make conversations from anywhere without coming into contact with any other soul.
 
 ### 1.1 Purpose:
 
@@ -40,8 +40,7 @@ Developers: Developers who can review the project’s capabilities and more easi
 End-users: End-users of this application who wish to read about what this project can do. This the user guide for them to use this application properly.
 
 ### 1.3 Product Scope 
-
-For the scope of the project “Real-time Chat Application", we will test as we build or make progress. We will start with the database. The database will be for the user register. Then we will add a menu, interface. We are near completion, we will do more testing. Upon completion, we will test to make it smoother and less buggy.
+We will test as we build or make progress forr the scope of the project “Real-time Chat Applications. We will start with the database. The database will be for the user register. Then we will add a menu, interface. We are near completion, we will do more testing. Upon completion, we will test to make it smoother and less buggy.
 
 ### 1.4 Risk Definition
 
@@ -57,7 +56,7 @@ As this is a web-based application so one of the main factors for this to work i
 
 User Story - Anyone can see and use the application
 
-As a User: I want to see the information and also might want to login into the admin panel. 
+As a User: I want to see the information and log into the admin panel. 
 
 Confirmation/Acceptance criteria:
 
@@ -141,7 +140,7 @@ There will be five types of identity that can control the system:
 
 ****Developers****: Developers are basically working to develop the project like he has the power to change the theme of the project and make changes in the design in a particular part of the whole system. Include new features in it and so on. However, developers have limitations like they cannot get full access to the system like admin or owner. The only things he can develop the system as the owner and admin want.
 
-****Communication Manager****: He is doing what is going on in the system. Like, He monitors the activity, the views of the project, how it works, and how the communication is going on with the users. In a word. He is just monitoring the things of the project and inform the monitoring update to the owner/ admin.
+****Communication Manager****: He is doing what is going on in the system. Like, He monitors the activity, the views of the project, how it works, and how the communication is going on with the users. In a word. He is just monitoring theproject's things and informingm the monitoring update to the owner/ admin.
 
 ****User****: The user would be able to chat, see who is online. He has the power to delete his own chat if necessary.
 
@@ -169,9 +168,9 @@ Requirements There are mainly two types of requirements.
  
 This section will cover the functional requirements of the chat application. 
 
-• Login Menu: This functional requirement is for prompting the user with the option to register for the chat application, logging in, or exit the program.
+• Login Menu: This functional requirement prompts the user to register for the chat application, log in, or exit the program.
 
-• Register function: This aspect of the login menu will ask the user for the name, username, and password of the client. The system will check if the username is available or not. It will close if the username is already taken and will go back to the main login menu.
+• Register function: This aspect of the login menu will ask the user for the client's name, username, and password. The system will check if the username is available or not. It will close if the username is already taken and will go back to the main login menu.
 
 • Photo Upload: The user can upload his/her photo during registration.
 
@@ -183,7 +182,7 @@ This section will cover the functional requirements of the chat application.
 
 • Different Browsers: The user can open the application with different browsers. Even opening in different browsers, users won’t get logged out.
 
-• Login / Logout function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online. This aspect will also give the option to log out of the chat application and will go back to the login menu.
+• Login / Logout function: This aspect will ask for the username and password. Errors will occur if there is a blank, the username doesn’t exist, or the password doesn’t match with the username. If the username and password match, you are online and able to message anyone else online. This aspect will also allow you to log out of the chat application and go back to the login menu.
 
 • Public Host: We will make it in Public Host. Not Private Host.
 
@@ -193,7 +192,7 @@ These are the nonfunctional requirements of the chat application. This is basica
 
 • User Friendly: The chat application needs to be user-friendly when using its user interface. 
 
-• Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge amount of users can act at a time and can access the system all features at a time and it will not affect the system performance. 
+• Performance and stability: This will be a web application where all the users can access the website from anywhere in the world. And an admin team will monitor all users. So a huge number of users can act at a time and can access the system all features at a time and not affect the system performance. 
 
 • Safety: There will be a backup log so that damage or crush data can be recover. 
 
@@ -209,8 +208,8 @@ These are the nonfunctional requirements of the chat application. This is basica
 
 3.They will also maximize efficiency, reliability, and safety.
  
-4. The admin team will also make sure that the information and services that are authentic on the website are verified and correct.
+4. The admin team will also make sure that the authentic information and services on the website are verified and correct.
 
 **Usability**: The system will ensure as much user access as possible. And the system will also have access to accounts. 
 
-**Testing during/after development**: Test the program and find any bugs or glitches in the chat application. Testing will take place as the application is developing, but the more developed it gets, the more testing will take place.
+**Testing during/after development**: Test the program and find any bugs or glitches in the chat application. Testing will occur as the application is developing, but the more developed it gets, the more testing will occur.
